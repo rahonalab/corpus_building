@@ -109,7 +109,7 @@ def parsealtciep(nlp,text,filename,target,lang):
        os.makedirs(target + "/" + "full" + "/")
     ciepf = target+"/full/"+Path(filename).stem+".conllu"
     ciep = preparetext(text)
-    print('Parsing full CIEP+, using pysbd')
+    print('Parsing full CIEP+')
     ciep = doublespacing(ciep)
     ciepconll = nlp(ciep)
     CoNLL.write_doc2conll(ciepconll,ciepf)
