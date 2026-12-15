@@ -90,6 +90,7 @@ def main():
     elif isinstance(args.config, str):     # We expect this to be a path to a JSON file
         config = load_config(args.config)
     print(config)
+    print("this is stanza "+stanza.__version__)
     for filename in sorted(glob.glob(args.source+'/*.txt')):
         file_content = open(filename, encoding='utf-8').read()
         print("Reading: " + filename)
